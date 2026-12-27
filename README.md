@@ -4,6 +4,8 @@ Use a spare Mac as a real extra display for another Mac, over your home network.
 
 macOS sees it as a normal extended display, so you can drag windows onto it and arrange it in System Settings. It is handy for older iMacs that support neither Target Display Mode nor AirPlay to Mac.
 
+![LendScreen's start window, and the pairing window asking whether the codes on both Macs match](docs/screenshot.png)
+
 - One app for both Macs, Apple silicon and Intel
 - Hardware H.264 video, up to 60 frames per second
 - Encrypted, with a one-time pairing code you compare on both screens
